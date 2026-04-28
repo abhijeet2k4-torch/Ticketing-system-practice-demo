@@ -20,7 +20,7 @@ export default function Signup(){
     try {
       // Remove confirm password before sending to server
       const { cpassword, ...dataToSend } = signUpData;
-      const res = await axios.post('http://localhost:3007/profile', dataToSend);
+      const res = await axios.post('enter your URL here', dataToSend);
       console.log(res.data);
       
       // Auto-login the user after signup

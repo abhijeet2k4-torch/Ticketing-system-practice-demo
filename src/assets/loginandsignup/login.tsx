@@ -18,7 +18,7 @@ export default function Login(){
 
   const onSubmit = async (loginData:FormData) => {
     try {
-      const res = await axios.get('http://localhost:3007/profile',{params: {username: loginData.username}});
+      const res = await axios.get('enter your URL here',{params: {username: loginData.username}});
       const user = res.data[0]
       if (!user) {
         alert("User not found")

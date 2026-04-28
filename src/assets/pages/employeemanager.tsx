@@ -15,7 +15,7 @@ function EmployeeManager() {
   const { register, watch } = useForm<SearchData>();
   const getEmployees = async() => {
     try{
-      const res = await axios.get('http://localhost:3007/profile');
+      const res = await axios.get('enter your URL here');
       setEmployees(res.data);
     } catch (error){console.log(error)}
   }
@@ -32,7 +32,7 @@ function EmployeeManager() {
       );
   const deleteEmployee = async (id: string) => {
     try {
-      await axios.delete(`http://localhost:3007/profile/${id}`);
+      await axios.delete(`enter your URL here/${id}`);
       getEmployees();
     } catch (error) {
       console.error('Error deleting employee:', error);

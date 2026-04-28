@@ -7,7 +7,7 @@ function ContentDashboard() {
   }, []);
   const employeeList = async () => {
     try{
-      const res = await axios.get('http://localhost:3007/profile');
+      const res = await axios.get('enter your URL here');
       console.log(res)
       setTotalEmployees(res.data.length);
     } catch (error) {
